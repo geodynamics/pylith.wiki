@@ -18,7 +18,9 @@ Branch naming should follow this schema (I think):
     <login name>/(feature|fix)-component-<detail>
 
 Fix all the bugs. Only checkin single changes per changset. This was hard with SVN and Mercurial, but with
-Git it is easy. The Emacs and SourceTree front ends allow you to "stage" individual parts of the diff. You can even highlight a few lines of the diff and stage it. I often break changes into 3 and 4 sets, so that each one is easy to understand. MAKE INFORMATIVE CHANGESET COMMENTS.
+Git it is easy. The Emacs and SourceTree front ends allow you to "stage" individual parts of the diff. You can even highlight a few lines of the diff and stage it. I often break changes into 3 and 4 sets, so that each one is easy to understand. MAKE INFORMATIVE CHANGESET COMMENTS. When your feature is ready for review and possible integration, run
+
+    git push --set-upstream origin <login name>/(feature|fix)-component-<detail>
 
 What if someone changed the branch while I was making changes? Here Git is easier too. You _stash_
 your changes, pull down the new stuff, and reapply them. If there are conflicts, they are easy to resolve in the SourceTree GUI. I really recommend it.
