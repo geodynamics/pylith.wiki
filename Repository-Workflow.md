@@ -10,12 +10,12 @@ together and pass the tests before we graduate them to 'master'.
 
 Create a new branch from master. ALWAYS create new branches from master (until I tell you not to).
 
-> git checkout master                                       # Now I am on branch 'master'
-> git checkout -b knepley/fix-plex-refine-3d # Create a new branch from master and put me on it
+    git checkout master                        # Now I am on branch 'master'
+    git checkout -b knepley/fix-plex-refine-3d # Create a new branch from master and put me on it
 
 Branch naming should follow this schema (I think):
 
->   <login name>/(feature|fix)-component-<detail>
+    <login name>/(feature|fix)-component-<detail>
 
 Fix all the bugs. Only checkin single changes per changset. This was hard with SVN and Mercurial, but with
 Git it is easy. The Emacs and SourceTree front ends allow you to "stage" individual parts of the diff. You can even highlight a few lines of the diff and stage it. I often break changes into 3 and 4 sets, so that each one is easy to understand. MAKE INFORMATIVE CHANGESET COMMENTS.
@@ -25,23 +25,23 @@ your changes, pull down the new stuff, and reapply them. If there are conflicts,
 
 Once you have checked in everything locally, push it up in your branch (I use the GUI for this):
 
->   git push
+    git push
 
 Now, we put it in 'next':
 
->   git checkout next                                  # Now I am on branch 'next'
->   git pull
->   git merge knepley/fix-plex-refine-3d # This merges in my work, there may be conflicts which you resolve
->   git commit                                              # I use the default message
->   git push
+    git checkout next                                  # Now I am on branch 'next'
+    git pull
+    git merge knepley/fix-plex-refine-3d # This merges in my work, there may be conflicts which you resolve
+    git commit                                              # I use the default message
+    git push
 
 We wait until it passes the tests, and then merge to 'master':
 
->   git checkout master
->   git pull
->   git merge knepley/fix-plex-refine-3d
->   git commit
->   git push
+    git checkout master
+    git pull
+    git merge knepley/fix-plex-refine-3d
+    git commit
+    git push
 
 ## Doing new development
 
@@ -65,6 +65,5 @@ Only push directly master, never a tracking branch like 'next', and not to 'main
 
 ## See also
 PETSc also provides instructions:
-
-  [PETSc git repository](https://bitbucket.org/petsc/petsc/wiki/Home)
-  [PETSc git instructions](https://bitbucket.org/petsc/petsc/wiki/developer-instructions-git)
+* [PETSc git repository](https://bitbucket.org/petsc/petsc/wiki/Home)
+* [PETSc git instructions](https://bitbucket.org/petsc/petsc/wiki/developer-instructions-git)
