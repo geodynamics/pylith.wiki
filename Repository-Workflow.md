@@ -65,6 +65,14 @@ Same thing, but you start your branch from 'maint', and merge back into both 'ma
 
 Only push directly master, never a tracking branch like 'next', and not to 'maint' since we also want to merge that to master. Only push simple, 1-line changes that could not possibly fail somewhere.
 
+## Adding submodules
+
+PyLith uses the CIG autoconf repo as a submodule in the directory m4.
+
+    git submodule add <repo URL> <folder>
+    git submodule init
+    git submodule update
+
 ## See also
 PETSc also provides instructions:
 * [PETSc git repository](https://bitbucket.org/petsc/petsc/wiki/Home)
