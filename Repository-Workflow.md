@@ -17,7 +17,7 @@ Branch naming should follow this schema (I think):
 
     <login name>/(feature|fix)-component-<detail>
 
-Fix all the bugs. Only checkin single changes per changset. This was hard with SVN and Mercurial, but with
+Fix all the bugs. Only commit single changes per changset. This was hard with SVN and Mercurial, but with
 Git it is easy. The Emacs and SourceTree front ends allow you to "stage" individual parts of the diff. You can even highlight a few lines of the diff and stage it. I often break changes into 3 and 4 sets, so that each one is easy to understand. MAKE INFORMATIVE CHANGESET COMMENTS. When your feature is ready for review and possible integration, run
 
     git push --set-upstream origin <login name>/(feature|fix)-component-<detail>
@@ -72,6 +72,10 @@ PyLith uses the CIG autoconf repo as a submodule in the directory m4.
     git submodule add <repo URL> <folder>
     git submodule init
     git submodule update
+
+To automatically initialize and update modules when cloning, use
+
+    git clone --recursive URL
 
 ## See also
 PETSc also provides instructions:
