@@ -59,7 +59,7 @@ into another, just like above. This is fine as long as both are definitely going
 
 ## Fixing a bug in the release
 
-Same thing, but you start your branch from 'maint', and merge back into both 'maint' and 'master'.
+Same thing, but you start your branch from 'maint', and merge back into both 'maint'. Also merge back into 'master' if the patch still applies.
 
 ## Pushing Directly
 
