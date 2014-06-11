@@ -2,5 +2,5 @@
 
 PyLith is a finite element code for the solution of dynamic and quasi-static tectonic deformation problems.
 
-* [PyLith User Resources](http://www.geodynamics.org/cig/software/pylith/user_resources)
+* [PyLith User Resources](http://wiki.geodynamics.org/software:pylith:start)
 * [Developer's guide](Repository-Workflow)
