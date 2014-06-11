@@ -33,7 +33,7 @@ Now, we put it in 'next':
 
     git checkout next                                  # Now I am on branch 'next'
     git pull
-    git merge knepley/fix-plex-refine-3d # This merges in my work, there may be conflicts which you resolve
+    git merge --no-ff knepley/fix-plex-refine-3d # This merges in my work, there may be conflicts which you resolve
     git commit                                              # I use the default message
     git push
 
@@ -41,7 +41,7 @@ We wait until it passes the tests, and then merge to 'master':
 
     git checkout master
     git pull
-    git merge knepley/fix-plex-refine-3d
+    git merge --no-ff knepley/fix-plex-refine-3d
     git commit
     git push
 
@@ -59,11 +59,11 @@ into another, just like above. This is fine as long as both are definitely going
 
 ## Fixing a bug in the release
 
-Same thing, but you start your branch from 'maint', and merge back into both 'maint'. Also merge back into 'master' if the patch still applies.
+Same thing, but you start your branch from 'maint', and merge back into 'maint'. Also merge back into 'master' if the patch still applies.
 
 ## Pushing Directly
 
-Only push directly master, never a tracking branch like 'next', and not to 'maint' since we also want to merge that to master. Only push simple, 1-line changes that could not possibly fail somewhere.
+Only push directly to 'master', never a tracking branch like 'next', and not to 'maint' since we may also want to merge the fix to 'master'. Only push simple, 1-line changes that could not possibly fail somewhere.
 
 ## Adding submodules
 
@@ -81,3 +81,5 @@ To automatically initialize and update modules when cloning, use
 PETSc also provides instructions:
 * [PETSc git repository](https://bitbucket.org/petsc/petsc/wiki/Home)
 * [PETSc git instructions](https://bitbucket.org/petsc/petsc/wiki/developer-instructions-git)
+
+
