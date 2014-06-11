@@ -1,10 +1,10 @@
 First, ALWAYS do everything in a branch. There are a few exceptions, but I am putting them at the end so you are not encouraged.
 
 We have three main branches: master, maint, and next.
-* 'master' is the main development branch that should always compile and pass the tests.
-* 'maint' is the branch tracking the release, and has all the release bug fixes.
+* 'master' is the main development branch that should always compile and pass the all of the tests. It is considered to be stable.
+* 'maint' is the branch tracking the release, and has all the release bug fixes. It is considered to be very stable.
 * 'next' is a dumping ground for all new development. It allows us to see if new changes can work
-together and pass the tests before we graduate them to 'master'.
+together and pass the tests before we graduate them to 'master'. It is considered to be unstable.
 
 ## Fixing a bug in development
 
