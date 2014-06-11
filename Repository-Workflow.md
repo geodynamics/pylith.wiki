@@ -82,4 +82,4 @@ PETSc also provides instructions:
 * [PETSc git repository](https://bitbucket.org/petsc/petsc/wiki/Home)
 * [PETSc git instructions](https://bitbucket.org/petsc/petsc/wiki/developer-instructions-git)
 
-
+[[images/git_petscworkflow.svg]]
