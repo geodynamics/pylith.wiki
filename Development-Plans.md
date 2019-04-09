@@ -8,39 +8,40 @@ This plan attempts to balance meeting short-term objectives of delivering high p
 
 ### Version 3.0 (June 2019)
 
-* Multiphysics  [30%]
-  * Implement modular approach for specifying governing equations and computing residuals and Jacobians.  
-  * Incompressible elasticity via a pressure field  [20%]
-* Higher order basis functions  [100%]
+* Multiphysics ![expert](images/expert.png) [30%]
+  * Implement modular approach for specifying governing equations and computing residuals and Jacobians. ![expert](images/expert.png)
+  * Incompressible elasticity via a pressure field  ![intermediate](images/intermediate.png) [20%]
+
+* Higher order basis functions ![difficult](images/difficult.png) [100%]
 
   Allow user to select order of basis functions independent of the mesh (which defines the geometry). This permits higher resolution for a given mesh.
 
-* Switch to using PETSc time-stepping (TS) algorithms.  [75%]
+* Switch to using PETSc time-stepping (TS) algorithms. ![intermediate](images/intermediate.png) [75%]
 
   Replace simple Python-based time-stepping implementations with PETSc time-stepping algorithms that provide support for higher order discretization in time and real adaptive time stepping.
 
-* Modular approach for initial conditions
+* Modular approach for initial conditions ![intermediate](images/intermediate.png) 
 
-* Testing via Method of Manufactured Solutions
+* Testing via Method of Manufactured Solutions ![difficult](images/difficult.png) 
 
 ### Version 3.1
 
-* Improve fault formulation for spontaneous rupture  [10%]
+* Improve fault formulation for spontaneous rupture ![expert](images/expert.png) [10%]
 
   Removes inner solve associated with updating Lagrange multipliers. This will significantly accelerate the nonlinear solve.
 
-* Add additional multiphysics implementations and rheologies
+* Add additional multiphysics implementations and rheologies ![intermediate](images/intermediate.png)
 
   * Poroelasticity  [5%]
 
 ### Version 3.2
 
-* Convert to Python 3
-* Drucker-Prager bulk rheology with relaxation to yield surface 
-* Elasticity + heat flow 
-* Reorganize output for time-dependent Green's functions and adjoints 
-* Multilevel nonlinear solve 
-* Radial basis functions for spatial databases 
+* Convert to Python 3 ![difficult](images/difficult.png) 
+* Drucker-Prager bulk rheology with relaxation to yield surface ![intermediate](images/intermediate.png) 
+* Elasticity + heat flow  ![intermediate](images/intermediate.png) 
+* Reorganize output for time-dependent Green's functions and adjoints ![intermediate](images/intermediate.png)  
+* Multilevel nonlinear solve  ![expert](images/expert.png) 
+* Radial basis functions for spatial databases  ![difficult](images/difficult.png) 
 
 ### Version 4.0
 
