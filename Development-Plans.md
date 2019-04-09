@@ -4,6 +4,8 @@ Priorities for PyLith software development, such as new features and enhancement
 
 This plan attempts to balance meeting short-term objectives of delivering high priority, new features and meeting long-term objectives of extending the code to solve a broader range of scientific problems.
 
+Current status of feature requests and implementation are available via [GitHub Issues](https://github.com/geodynamics/pylith/issues).
+
 ## Current, April 2019
 
 ### Version 3.0 (June 2019)
