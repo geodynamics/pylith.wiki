@@ -74,9 +74,9 @@ This plan attempts to balance meeting short-term objectives of delivering high p
 
 ## Previous
 
-  * May 2017
-  * Nov 2016
-  * Jun 2016
-  * Mar 2015
-  * Feb 2014
+  * [May 2017](https://wiki.geodynamics.org/software:pylith:plans:2017-05)
+  * [Nov 2016](https://wiki.geodynamics.org/software:pylith:plans:2016-11)
+  * [Jun 2016](https://wiki.geodynamics.org/software:pylith:plans:2016)
+  * [Mar 2015](https://wiki.geodynamics.org/software:pylith:plans:2015)
+  * [Feb 2014](https://wiki.geodynamics.org/software:pylith:plans:2014)
 
