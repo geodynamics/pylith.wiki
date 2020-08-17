@@ -12,7 +12,7 @@ Current status of feature requests and implementation are available via [GitHub 
 
 ## Previous
 
-  * [April 2019](devplans/DevelopmentPlan-2019-04)
+  * [April 2019](devplans/DevelopmentPlan-2019-04.md)
   * [May 2017](https://wiki.geodynamics.org/software:pylith:plans:2017-05)
   * [Nov 2016](https://wiki.geodynamics.org/software:pylith:plans:2016-11)
   * [Jun 2016](https://wiki.geodynamics.org/software:pylith:plans:2016)
